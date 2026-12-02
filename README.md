@@ -37,3 +37,15 @@ The analysis file is organized into six standalone queries. It includes multi-ta
 - \`sql/03_analysis.sql\` — analysis queries with comments
 
 All amounts and names are fictional. Currency conversion values are fixed teaching assumptions, not live exchange rates.
+
+## Screenshots and sample output
+
+This is a SQL project without a graphical dashboard. The six commented analysis queries in sql/03_analysis.sql are the reviewable outputs; all data is synthetic.
+
+## Tech stack
+
+PostgreSQL 14+ · SQL (joins, CTEs, window functions, aggregation) · synthetic relational data.
+
+## Business value
+
+The queries demonstrate how a retail team could compare revenue across regions and time, rank products, and identify high-value customer groups using a consistent relational model.
